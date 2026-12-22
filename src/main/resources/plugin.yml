@@ -1,0 +1,36 @@
+name: CustomMenuPlugin
+version: 1.6.2
+main: com.example.custommenu.CustomMenuPlugin
+api-version: '1.21'
+commands:
+  menu:
+    description: Открывает главное меню
+    usage: /menu
+  ah:
+    description: Аукцион
+    usage: /ah
+  setwarp:
+    description: Установить варп (только OP)
+    usage: /setwarp <название>
+  warp:
+    description: Телепортироваться на варп
+    usage: /warp <название>
+  sethome:
+    description: Установить точку дома
+    usage: /sethome <название>
+  home:
+    description: Телепортироваться на точку дома
+    usage: /home <название>
+  delhome:
+    description: Удалить точку дома
+    usage: /delhome <название>
+  homes:
+    description: Список ваших домов
+    usage: /homes
+  donate:
+    description: Выдать донат игроку (OP)
+    usage: /donate <игрок> <название>
+permissions:
+  custommenu.setwarp:
+    description: Позволяет устанавливать варпы
+    default: op
